@@ -1,0 +1,17 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.wrapper{
+    height: 100vh;
+    margin: 20px 20px;
+    display: flex;
+    justify-content: center;
+}
+.content{
+    background-color: yellow;
+
+    width: clamp(300px, 100%, 800px);
+}
+
